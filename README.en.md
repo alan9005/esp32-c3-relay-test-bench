@@ -10,6 +10,8 @@ The **ESP32-C3** acts as the Modbus master, controlling 16 relay outputs over an
 
 > The web panel supports **Chinese / English** switching.
 
+> This repo also contains the **Column (升降柱) control board** project; see [`column-说明.md`](column-说明.md) (Chinese) and [`column.yaml`](column.yaml).
+
 ---
 
 ## 1. Hardware & Wiring
@@ -51,6 +53,10 @@ The **ESP32-C3** acts as the Modbus master, controlling 16 relay outputs over an
 ```
 .
 ├── my-iot-relay-c3-demo.yaml      # ESP32-C3 relay test bench config
+├── column.yaml                    # Column (ESP32-S3) config
+├── column-说明.md                 # Column project docs (Chinese)
+├── effects/                       # Column LED effects (referenced by column.yaml)
+├── CHANGELOG.md                   # Change log
 ├── web/
 │   ├── relay_dashboard.js         # Web control panel (bilingual)
 │   └── relay_dashboard.css        # Panel styles

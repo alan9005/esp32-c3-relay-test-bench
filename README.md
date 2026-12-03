@@ -10,6 +10,8 @@
 
 > 网页控制面板支持 **中文 / English 双语切换**。
 
+> 本仓库同时包含 **升降柱（Column）控制板** 项目，详见 [`column-说明.md`](column-说明.md) 与 [`column.yaml`](column.yaml)。
+
 ---
 
 ## 一、硬件组成与接线
@@ -51,6 +53,10 @@
 ```
 .
 ├── my-iot-relay-c3-demo.yaml      # ESP32-C3 继电器测试台主配置
+├── column.yaml                    # 升降柱（ESP32-S3）主配置
+├── column-说明.md                 # 升降柱项目说明
+├── effects/                       # 升降柱 LED 灯效（column.yaml 引用）
+├── CHANGELOG.md                   # 修改记录
 ├── web/
 │   ├── relay_dashboard.js         # 网页控制面板（中英双语）
 │   └── relay_dashboard.css        # 面板样式
